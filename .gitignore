@@ -359,3 +359,9 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+
+
+
+[Bb]in/
+[Dd]ebug/
