@@ -211,3 +211,8 @@ Id,ReceiptNo,Item,Quantity,RenterName,Date,ReturnedQty,LostQty,LastUpdate,Update
 210,PB-000243,Kayak,2,Nicole Tan,2026-11-30 08:00:00,2,0,2026-11-30 12:00,teller,0,False
 211,PB-000245,Banana Boat,1,Jasmine Cruz,2026-12-03 08:15:00,1,0,2026-12-03 10:15,teller,0,False
 212,PB-000247,Life Jacket,2,Paolo Navarro,2026-12-07 14:55:00,2,0,2026-12-07 17:55,teller,0,False
+213,PB-000248,Cottage (Small),2,Alex Gonzaga,2026-12-07 19:51:01,0,0,,,0,False
+214,PB-000248,Cottage (Big),1,Alex Gonzaga,2026-12-07 19:51:01,0,0,,,0,False
+215,PB-000248,Kayak,1,Alex Gonzaga,2026-12-07 19:51:01,0,0,,,0,False
+216,PB-000248,Life Jacket,2,Alex Gonzaga,2026-12-07 19:51:01,0,0,,,0,False
+217,PB-000248,Banana Boat,1,Martin Gomez,2026-12-07 19:51:01,0,0,,,0,False
