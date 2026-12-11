@@ -1,0 +1,4 @@
+DateTime,AdminName,Action,Details
+"2026-08-01 08:00:00","Prince Jaesar Honculada","Update Total Stock","Cottage (Small): total=8"
+"2026-10-01 08:15:00","Prince Jaesar Honculada","Under Maintenance","Life Jacket: quantity=2"
+"2026-12-06 16:05:00","Prince Jaesar Honculada","Void Transaction","PB-000019 - Duplicate entry encoded by mistake"
